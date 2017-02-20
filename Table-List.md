@@ -19,4 +19,4 @@
 |論文名(英)|title_E|string|null:false default ''|English Title|
 |筆頭著者|Lead_author|string|null:false|鈴木太郎|
 |共著者|Co_author|string||佐藤花子|
-|アブストラクト|abstract|string|text|ああああああああ|
+|アブストラクト|abstract|text||ああああああああ|
