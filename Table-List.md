@@ -8,7 +8,7 @@
 |学籍番号|snum|string|null:false|s14t206|
 |パスワード|password|string|null:false|hogehoge|
 |アカウント名|account|string|null:false|hukurou|
-|管理者権限|admin|boolean|default|true|
+|管理者権限|admin|boolean|default true|true|
 
 
 ### Paper
