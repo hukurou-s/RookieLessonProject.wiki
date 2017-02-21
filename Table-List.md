@@ -15,8 +15,8 @@
 
 |名|カラム名|型|制約|例|
 |---|---|---|---|---|
-|論文名(日)|title_J|string|null:false default:''|論文のタイトル|
-|論文名(英)|title_E|string|null:false default:''|English Title|
-|筆頭著者|Lead_author|string|null:false|鈴木太郎|
-|共著者|Co_author|string||佐藤花子|
+|論文名(日)|title_ja|string|null:false default:''|論文のタイトル|
+|論文名(英)|title_en|string|null:false default:''|English Title|
+|筆頭著者|lead_author|string|null:false|鈴木太郎|
+|共著者|co_author|string||佐藤花子|
 |アブストラクト|abstract|text|null:false default:''|ああああああああ|
